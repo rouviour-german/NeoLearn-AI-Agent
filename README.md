@@ -124,6 +124,10 @@ A true paradigm shift lies in the headless orchestration standard. Integrate Neo
 
 ---
 
+---
+
+---
+
 ## Author & Contact
 
 - **GitHub:** [@rouviour-german](https://github.com/rouviour-german)
